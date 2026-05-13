@@ -1,0 +1,191 @@
+body{
+  font-family: "Supermercado One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body, ul{
+	margin: 0;
+	padding:0;
+}
+
+h1,h2, .skill-list {
+  font-family: "Supermercado One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img{
+	/*this limit width image*/
+	max-width: 100%;
+}
+nav{
+	background-color: 	#8DDEFC;
+	position: fixed;
+	z-index: 1;
+	width: 100%;
+}
+header{
+	top:70px;
+	position: relative;
+	margin-bottom:  20px;
+	background-image: url('../img/background.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position-y: center; 
+}
+
+nav ul li{
+	display: inline-block;
+	margin: 0 15px;
+	padding:0;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 14px;
+}
+
+nav ul{
+	margin: 0 auto;
+	text-align: center;
+	padding: 30px;
+
+}
+
+h1 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+h2 {
+    font-size: 3rem;
+    line-height: 1.2;
+    font-weight: 600;
+}
+h1, h2{
+	font-weight: normal;
+}
+p{
+	line-height: 150%;
+}
+
+ul li{
+	list-style: none;
+	margin: 10px 0;
+}
+
+.button{
+	border: 1px solid rgb(0, 0, 0);
+	font-size: 15px;
+	border-radius: 20px;
+	text-decoration: none;
+	color: rgb(0, 0, 0);
+	padding: 10px 20px;
+	margin-top:40px;
+	display: inline-block;
+	transition: background 0.5s ease-in-out;
+}
+.button:hover{
+	background:rgb(255, 254, 254);
+	color: #8DDEFC; 
+
+}
+figcaption{
+	font-size: 10px;
+	margin-top: 10px;
+}
+
+.intro-img{
+	box-shadow: 1px 2px 30px rgb(255, 255, 255);
+	margin-top: 30px;
+
+}
+
+.skill-list {
+	text-align: center;
+	font-size: 50px;
+	line-height: 150%;
+	margin-bottom:130px;
+	margin-top: 130px;
+}
+.project{
+	margin: 30px 0; 
+	padding: 50px;
+}
+
+.blue{
+	background-color: #8DDEFC;
+}
+
+.project .button{
+	margin-top: 10px;
+}
+footer{
+	text-align: center;
+	margin:100px;
+
+}
+footer h2{
+	font-size: 50px;
+	margin-bottom:100px; 
+
+}
+.right-alignment{
+	text-align: right;
+}
+
+li.empty{
+	width: 90px;
+	border-top: 1px solid rgb(0, 0, 0);
+	top:-5px;
+	position: relative; 
+}
+
+nav li a{
+	text-decoration: none;
+	color: rgb(0, 0, 0);
+}
+nav li a:hover{
+	text-decoration: underline;
+}
+.skill-list li {
+    margin: 10px 0;
+}
+
+.skill-list a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.skill-list a:hover {
+    color: #8DDEFC;
+    padding-left: 8px;
+}
+
+#contact a,
+#contact a:visited{
+	text-decoration:none;
+	color:black;
+}
+.research{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.image-content{
+    margin-left: auto;
+}
+
+.image-content img{
+    width: 500px;
+}
+img.align-right{
+	width:400px;
+	height: auto;;
+
+	display:grid;
+	margin-left:auto;
+}
